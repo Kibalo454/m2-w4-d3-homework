@@ -1,0 +1,101 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #efe2c8; /* matches the original tan page */
+  color: #111;
+}
+
+/* Split background columns */
+.leftside {
+  background-color: rgb(77, 192, 154);
+  min-height: 100vh;
+}
+.rightside {
+  background-color: rgb(238, 226, 192);
+  min-height: 100vh;
+}
+
+/* White overlay container centered on the split bg */
+#container {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  min-width: 1100px;
+  min-height: 1050px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 0.7em;
+  padding-bottom: 60px;
+}
+
+/* Header bar */
+header {
+  background-color: rgba(231, 229, 229, 0.5);
+  font-size: 2.75em;
+  padding: 0.5em;
+  color: rgb(216, 150, 7);
+}
+header span { font-family: 'Sacramento', cursive; }
+
+/* Inner layout spacing */
+.content-wrap {
+  position: relative;
+  padding: 12px 24px 80px 24px;
+}
+
+/* Photo strip on the left inside the white container */
+#photos { width: 220px; padding: 12px; }
+#photos img {
+  display: block;
+  width: 180px;
+  margin: 0.75em;
+  border: 0.85em solid #fff;
+  border-radius: 6px;
+  background: #ddd;
+}
+
+/* Comments title placement to match the reference */
+.comments-title {
+  position: relative;
+  color: rgb(60, 190, 160);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 18px 0 10px 26px;
+}
+
+/* Comments list area */
+#blogposts {
+  padding: 20px 26px 0 26px;
+}
+
+/* Post card look */
+.post {
+  background: #fff;
+  margin: 25px 0;
+  padding: 25px;
+  border: 2px solid rgba(83, 78, 58, 0.6);
+  border-radius: 8px;
+  line-height: 1.4;
+}
+
+/* Inline meta line */
+.post-header { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.avatar {
+  width: 40px; height: 40px; border-radius: 4px;
+  background: #9aa3ad; flex: 0 0 40px;
+  border: 1px solid #cbd5e1; object-fit: cover;
+}
+.meta { font-size: 14px; color: #333; }
+.author { font-weight: bold; }
+.reply { margin-left: auto; font-size: 12px; cursor: pointer; text-decoration: underline; color: #666; }
+
+/* Footer sticks to bottom of the white container */
+footer {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 50px;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center; font-size: 0.85em; color: #333;
+}
+
+/* Utility: ensure the split bg spans full screen even under the overl*
